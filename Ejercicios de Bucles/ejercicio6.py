@@ -1,3 +1,4 @@
-num = int(input("Introduce un numero entero: "))
-for i in range (1,num+1):
-    print ("*" * i)
+altura = int(input("Introduce la altura del triángulo: "))
+
+for fila in range(1, altura + 1):
+    print("*" * fila)
